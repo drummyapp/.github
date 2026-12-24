@@ -1,4 +1,4 @@
-[![Drummy](https://raw.githubusercontent.com/drummyapp/.github/main/profile/drummy.png?v=2)](https://drummy.ru/)
+[![Drummy](https://raw.githubusercontent.com/drummyapp/.github/main/profile/cover.png)](https://drummy.ru/)
 
 ## Шпаргалка для барабанщика
 
